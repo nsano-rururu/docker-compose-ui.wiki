@@ -26,5 +26,5 @@ rururukenken/docker-compose-ui
 ```shell
 docker build . -t rururukenken/docker-compose-ui
 docker tag rururukenken/docker-compose-ui:latest rururukenken/docker-compose-ui:<version>
-docker push rururukenken/docker-compose-ui:<version>
+docker push rururukenken/docker-compose-ui
 ```
